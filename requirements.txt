@@ -1,0 +1,13 @@
+# Requirements for AI Research Assistant System
+# Python 3.8+
+
+# Core dependencies (minimal for demonstration)
+# In production, you might want to add:
+# - langchain>=0.0.300
+# - openai>=1.0.0
+# - requests>=2.31.0
+# - beautifulsoup4>=4.12.0
+
+# For this implementation, we use only standard library
+# No external dependencies required for the base implementation
+
